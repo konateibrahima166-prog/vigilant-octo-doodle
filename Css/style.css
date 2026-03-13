@@ -1,0 +1,741 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+.active{
+    color: greenyellow;
+}
+h2{
+  position: relative;
+  display: inline-block;
+  color: white;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+h2::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 3px;
+  background: #00ff66;
+  box-shadow: 0 0 10px #00ff66, 0 0 20px #00ff66;
+  text-align: center;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#07140d;
+}
+
+header h1{
+color:#2ecc71;
+font-size:30px;
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px #2ecc71;
+}
+
+to{
+text-shadow:0 0 25px #2ecc71, 0 0 40px #27ae60;
+}
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:18px;
+position:relative;
+}
+
+nav a::after{
+content:"";
+position:absolute;
+width:0;
+height:2px;
+background:#2ecc71;
+left:0;
+bottom:-5px;
+transition:0.4s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+/* IMAGE PRINCIPALE */
+
+.hero{
+height:80vh;
+background-image:url("images/golf.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero-text{
+background:rgba(0,0,0,0.6);
+padding:40px;
+border-radius:10px;
+}
+
+.hero-text h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:18px;
+margin-bottom:25px;
+}
+
+/* BOUTON */
+
+.btn{
+text-decoration:none;
+background:#2ecc71;
+color:white;
+padding:12px 25px;
+border-radius:30px;
+font-size:18px;
+transition:0.3s;
+}
+
+.btn:hover{
+box-shadow:0 0 15px #2ecc71, 0 0 30px #2ecc71;
+transform:scale(1.05);
+}
+.hero-text{
+background:rgba(0,0,0,0.6);
+padding:40px;
+border-radius:10px;
+animation: apparition 2s;
+}
+
+@keyframes apparition{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+/* PRESENTATION */
+
+.presentation{
+padding:80px;
+text-align:center;
+}
+
+.presentation h2{
+font-size:35px;
+margin-bottom:20px;
+color:#2ecc71;
+}
+
+.presentation p{
+max-width:800px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#07140d;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+
+body{
+background-color:#0b1f0b;
+color:white;
+line-height:1.6;
+}
+
+/* HEADER */
+
+.sport-header{
+height:70vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background-image:url("../images/golf.jpg");
+background-size:cover;
+background-position:center;
+}
+
+.sport-header h1{
+font-size:60px;
+letter-spacing:3px;
+margin-bottom:10px;
+text-shadow:2px 2px 10px black;
+}
+
+.sport-header p{
+font-size:20px;
+max-width:600px;
+}
+
+/* PRESENTATION */
+
+.presentation{
+padding:80px 10%;
+text-align:center;
+}
+
+.presentation h2{
+font-size:40px;
+margin-bottom:30px;
+color:#7CFC00;
+}
+
+.intro{
+max-width:800px;
+margin:auto;
+font-size:18px;
+opacity:0.9;
+}
+.accueil{
+  background-image: url("Images/golf01");
+}
+
+
+/* ASPECTS */
+
+.aspects{
+padding:80px 10%;
+text-align:center;
+}
+
+.aspects h2{
+font-size:40px;
+margin-bottom:50px;
+color:#7CFC00;
+}
+
+/* CARDS */
+
+.cards{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+/* CARD STYLE */
+
+.card{
+background:#122e12;
+padding:30px;
+width:280px;
+border-radius:15px;
+position:relative;
+overflow:hidden;
+transition:0.4s;
+}
+
+/* animation contour */
+
+.card::before{
+content:"";
+position:absolute;
+top:-2px;
+left:-2px;
+right:-2px;
+bottom:-2px;
+background:linear-gradient(45deg,#00ff6a,#7CFC00,#00ff6a);
+z-index:-1;
+filter:blur(10px);
+opacity:0;
+transition:0.4s;
+}
+
+.card:hover::before{
+opacity:1;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* texte cartes */
+
+.card h3{
+margin-bottom:15px;
+color:#7CFC00;
+}
+
+.card p{
+font-size:15px;
+opacity:0.9;
+}
+
+/* IMAGE SECTION */
+
+.image-section{
+padding:80px 10%;
+text-align:center;
+}
+
+.image-section h2{
+font-size:35px;
+margin-bottom:40px;
+color:#7CFC00;
+}
+
+.image-section img{
+width:80%;
+max-width:900px;
+border-radius:15px;
+transition:0.5s;
+}
+
+.image-section img:hover{
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+margin-top:60px;
+padding:20px;
+text-align:center;
+background:black;
+font-size:14px;
+opacity:0.7;
+}
+.celebrites{
+padding:80px 10%;
+text-align:center;
+background-color:#0b1f0b;
+}
+
+.celebrites h2{
+font-size:40px;
+margin-bottom:60px;
+color:#7CFC00;
+text-shadow: 1px 1px 5px black;
+}
+
+/* CONTAINER DES CARTES */
+
+.cards-container{
+display:flex;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+margin-top: 50px;
+}
+
+/* TITRE DU JOUEUR */
+
+.flip-card h3{
+margin-bottom:15px;
+color:white;
+text-shadow: 1px 1px 3px black;
+}
+
+/* STRUCTURE DE LA CARTE */
+
+.flip-card{
+background:transparent;
+width:260px;
+height:340px;
+perspective:1200px;
+position:relative;
+}
+
+/* INTERIEUR */
+
+.flip-card-inner{
+position:relative;
+width:100%;
+height:100%;
+text-align:center;
+transition:transform 0.8s;
+transform-style:preserve-3d;
+border-radius:15px;
+}
+
+/* ROTATION AU HOVER */
+
+.flip-card:hover .flip-card-inner{
+transform:rotateY(180deg) scale(1.05);
+}
+
+/* FACE AVANT ET ARRIERE */
+
+.flip-card-front,
+.flip-card-back{
+position:absolute;
+width:100%;
+height:100%;
+backface-visibility:hidden;
+border-radius:15px;
+overflow:hidden;
+box-shadow: 0 0 15px rgba(0,255,106,0.3);
+transition:0.4s;
+}
+
+/* BORDURE LUMINEUSE ANIMEE */
+
+.flip-card::before{
+content:"";
+position:absolute;
+top:-2px; left:-2px; right:-2px; bottom:-2px;
+background: linear-gradient(45deg, #00ff6a, #7CFC00, #00ff6a, #7CFC00);
+border-radius:16px;
+z-index:-1;
+filter:blur(8px);
+opacity:0;
+transition:0.5s;
+}
+
+.flip-card:hover::before{
+opacity:1;
+}
+
+/* FACE AVANT */
+
+.flip-card-front img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* FACE ARRIERE */
+
+.flip-card-back{
+background:#122e12;
+color:white;
+transform:rotateY(180deg);
+display:flex;
+align-items:center;
+justify-content:center;
+padding:20px;
+font-size:15px;
+line-height:1.5;
+}
+
+/* EFFET DE FLOTTAISON */
+
+.flip-card:hover{
+transform: translateY(-10px);
+transition:0.4s;
+}
+
+/* RESPONSIVE POUR TELEPHONE */
+
+@media screen and (max-width: 768px){
+.cards-container{
+flex-direction:column;
+align-items:center;
+gap:30px;
+}
+}
+.comp-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+}
+
+/* STRUCTURE DE LA CARTE */
+.flip-card{
+background:transparent;
+width:260px;
+height:340px;
+perspective:1000px;
+position:relative;
+transition: transform 0.4s;
+}
+
+/* EFFET LUMINEUX AUTOUR */
+.flip-card::before{
+content:"";
+position:absolute;
+top:-5px;
+left:-5px;
+right:-5px;
+bottom:-5px;
+border-radius:20px;
+background: linear-gradient(45deg, #00ff6a, #7CFC00, #00ff6a, #7CFC00);
+filter: blur(15px);
+opacity:0;
+transition:0.5s;
+z-index:-1;
+}
+
+/* activation glow au survol */
+.flip-card:hover::before{
+opacity:1;
+}
+
+/* ROTATION AU SURVOL */
+.flip-card-inner{
+position:relative;
+width:100%;
+height:100%;
+text-align:center;
+transition:transform 0.8s;
+transform-style:preserve-3d;
+border-radius:15px;
+}
+.flip-card:hover .flip-card-inner{
+transform:rotateY(180deg) scale(1.05);
+}
+
+/* FACE AVANT (description) */
+.flip-card-front{
+position:absolute;
+width:100%;
+height:100%;
+backface-visibility:hidden;
+border-radius:15px;
+background:#122e12;
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+box-shadow:0 0 15px rgba(0,255,106,0.3);
+transition:0.4s;
+}
+
+/* FACE ARRIERE (image) */
+.flip-card-back{
+position:absolute;
+width:100%;
+height:100%;
+backface-visibility:hidden;
+border-radius:15px;
+overflow:hidden;
+transform:rotateY(180deg);
+}
+.flip-card-back img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* Shadow supplémentaire pour glow */
+.flip-card:hover{
+box-shadow:0 0 25px #7CFC00, 0 0 50px #00ff6a;
+transform: translateY(-10px);
+}
+.intro-competition{
+text-align:center;
+color:white;
+max-width:800px;
+margin:40px auto;
+font-size:18px;
+line-height:1.6;
+}
+/* RESPONSIVE */
+@media screen and (max-width:768px){
+.comp-grid{
+flex-direction:column;
+align-items:center;
+gap:30px;
+}
+}
+.regles-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+}
+
+/* CARTES LUMINEUSES */
+.regle-card{
+background:#122e12;
+color:white;
+padding:20px;
+width:280px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 15px rgba(0,255,106,0.4);
+transition: transform 0.3s, box-shadow 0.3s;
+position:relative;
+}
+
+/* Glow autour au survol */
+.regle-card::before{
+content:"";
+position:absolute;
+top:-5px;
+left:-5px;
+right:-5px;
+bottom:-5px;
+border-radius:20px;
+background: linear-gradient(45deg, #00ff6a, #7CFC00, #00ff6a, #7CFC00);
+filter: blur(15px);
+opacity:0;
+transition:0.5s;
+z-index:-1;
+}
+
+.regle-card:hover::before{
+opacity:1;
+}
+
+/* Léger zoom au survol */
+.regle-card:hover{
+transform: translateY(-5px);
+box-shadow:0 0 25px #7CFC00,0 0 40px #00ff6a;
+}
+
+/* Titres des cartes */
+.regle-card h3{
+margin-bottom:10px;
+color:#7CFC00;
+}
+.titre-video{
+text-align:center;
+color:#7CFC00;
+margin-top:50px;
+font-size:40px;
+position: relative;
+display: inline-block;
+left: 50%; 
+transform: translateX(-50%);
+}
+.titre-video::after{
+content:"";
+display:block;
+width:120px;
+height:4px;
+background:#00ff88;
+margin:10px auto 0;
+border-radius:5px;
+box-shadow:0 0 10px #00ff88,
+           0 0 20px #00ff88,
+           0 0 40px #00ff88;
+}
+
+/* CONTENEUR */
+.video-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+margin-top:60px;
+}
+
+/* CARTE */
+.video-card{
+width:260px;
+height:260px;
+perspective:1000px;
+}
+
+/* INTERIEUR */
+.video-inner{
+position:relative;
+width:100%;
+height:100%;
+transition:transform 0.8s;
+transform-style:preserve-3d;
+}
+
+/* ROTATION */
+.video-card:hover .video-inner{
+transform:rotateY(180deg);
+}
+
+/* FACE AVANT */
+.video-front{
+position:absolute;
+width:100%;
+height:100%;
+background:linear-gradient(145deg,#0f9d58,#0b6e3f);
+border-radius:15px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+box-shadow:0 0 20px #00ff88;
+backface-visibility:hidden;
+}
+
+/* FACE ARRIERE */
+.video-back{
+position:absolute;
+width:100%;
+height:100%;
+background:black;
+border-radius:15px;
+display:flex;
+justify-content:center;
+align-items:center;
+transform:rotateY(180deg);
+backface-visibility:hidden;
+box-shadow:0 0 20px #00ff88;
+}
+.video-background {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* pleine hauteur écran */
+  overflow: hidden;
+}
+
+.bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  z-index: -1; /* derrière le contenu */
+  object-fit: cover; /* couvre tout l'espace sans déformation */
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  padding-top: 40vh;
+}
